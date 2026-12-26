@@ -722,6 +722,17 @@ body {
   font-weight: 600;
   padding: 6px 12px;
   border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.toolkit-pills span img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  display: block;
+  border-radius: 3px;
 }
 
 /* SECTION 03: MY WORK INCLUDES */
