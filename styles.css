@@ -84,6 +84,31 @@ body {
   opacity: 0.6;
 }
 
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-contact-btn {
+  background: var(--burgundy);
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 9px 18px;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.nav-contact-btn:hover {
+  background: var(--ink);
+  transform: translateY(-1px);
+}
+
 .nav-toggle {
   display: none;
   background: none;
@@ -1285,6 +1310,11 @@ a.contact-card:hover {
 
   .nav-links a {
     padding: 10px 0;
+  }
+
+  .nav-contact-btn {
+    padding: 7px 14px;
+    font-size: 0.68rem;
   }
 
   .hero-dossier-card {
