@@ -236,13 +236,6 @@ body {
   transform: rotate(-3deg);
 }
 
-.script-heart {
-  font-family: var(--font-body);
-  font-size: 0.52em;
-  color: var(--burgundy);
-  vertical-align: middle;
-}
-
 .hero-tagline {
   max-width: 520px;
   font-size: 1.02rem;
@@ -337,51 +330,101 @@ body {
   justify-content: center;
 }
 
-.hero-portrait-card {
+.hero-dossier-card {
   width: 100%;
-  max-width: 410px;
-  aspect-ratio: 4 / 4.4;
-  border-radius: 210px 210px 28px 28px;
-  overflow: hidden;
-  position: relative;
-  border: 6px solid var(--white);
-  box-shadow: 0 24px 48px rgba(24, 14, 16, 0.18);
+  max-width: 440px;
   background: var(--ink);
-}
-
-.hero-portrait-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center center;
-  display: block;
-}
-
-.hero-card-badge {
-  position: absolute;
-  bottom: 16px;
-  left: 16px;
-  right: 16px;
-  background: rgba(18, 13, 14, 0.84);
-  backdrop-filter: blur(8px);
   color: var(--white);
-  padding: 12px 16px;
-  border-radius: 14px;
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 22px;
+  padding: 26px 24px;
+  border: 1px solid rgba(88, 9, 19, 0.35);
+  box-shadow: 0 26px 52px rgba(24, 14, 16, 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.hd-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #f3c8cd;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.hd-headline {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hd-headline strong {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  line-height: 0.98;
+  letter-spacing: 0.02em;
+  color: var(--white);
+}
+
+.hd-headline span {
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.hd-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hd-row {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-left: 3px solid var(--burgundy-mid);
+  border-radius: 10px;
+  padding: 10px 12px;
   display: flex;
   flex-direction: column;
   gap: 2px;
 }
 
-.hero-card-badge span {
-  font-size: 0.62rem;
+.hd-tag {
+  font-size: 0.58rem;
   font-weight: 700;
   letter-spacing: 0.12em;
   color: #f3c8cd;
 }
 
-.hero-card-badge strong {
-  font-size: 0.88rem;
+.hd-row b {
+  font-size: 0.84rem;
+  color: var(--white);
+}
+
+.hd-row small {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.74);
+  line-height: 1.35;
+}
+
+.hd-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.hd-foot strong {
+  color: #f3c8cd;
 }
 
 /* SECTION 01: WHO AM I */
@@ -1244,8 +1287,8 @@ a.contact-card:hover {
     padding: 10px 0;
   }
 
-  .hero-portrait-card {
-    max-width: 320px;
+  .hero-dossier-card {
+    max-width: 100%;
   }
 
   .pill-metrics {
